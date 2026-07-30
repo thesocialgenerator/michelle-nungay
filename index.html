@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Michelle Suico-Nungay | Bookkeeping for Property Management &amp; Real Estate</title>
+<meta name="description" content="Certified QuickBooks ProAdvisor and real estate bookkeeper helping property management companies, real estate investors, and small businesses stay financially organized. Monthly bookkeeping, accounts payable, reconciliation, and reporting.">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Michelle Suico-Nungay | Real Estate &amp; Property Management Bookkeeper">
+<meta property="og:description" content="Certified QuickBooks ProAdvisor helping property management and real estate businesses stay financially organized with accurate books and reliable reporting.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.michellesuiconungay.com">
+<meta property="og:image" content="https://www.michellesuiconungay.com/og-image.jpg">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Michelle Suico-Nungay | Real Estate &amp; Property Management Bookkeeper">
+<meta name="twitter:description" content="Certified QuickBooks ProAdvisor helping property management and real estate businesses stay financially organized.">
+
+<!-- Schema.org -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Michelle Suico-Nungay Bookkeeping",
+  "description": "Bookkeeping, accounts payable, and financial reporting for property management and real estate businesses.",
+  "areaServed": "United States",
+  "knowsAbout": ["QuickBooks Online", "Xero", "Bookkeeping", "Accounts Payable", "Property Management Accounting"],
+  "founder": {
+    "@type": "Person",
+    "name": "Michelle Suico-Nungay",
+    "jobTitle": "Certified QuickBooks ProAdvisor & Real Estate Bookkeeper"
+  }
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --primary:#0F172A;
+    --accent:#10B981;
+    --accent-soft:#ECFDF5;
+    --bg:#FFFFFF;
+    --card:#F8FAFC;
+    --border:#E2E8F0;
+    --text:#334155;
+    --text-soft:#64748B;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:'Inter',sans-serif;
+    color:var(--text);
+    background:var(--bg);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4,.display{
+    font-family:'Plus Jakarta Sans',sans-serif;
+    color:var(--primary);
+    letter-spacing:-0.02em;
+  }
+  .container{max-width:1180px;margin:0 auto;padding:0 24px;}
+  a{color:inherit;text-decoration:none;}
+
+  /* ---------- Navbar ---------- */
+  .nav{
+    position:fixed;top:0;left:0;right:0;z-index:100;
+    background:rgba(255,255,255,0.75);
+    backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+    border-bottom:1px solid transparent;
+    transition:border-color .3s ease, box-shadow .3s ease;
+  }
+  .nav.scrolled{border-bottom:1px solid var(--border); box-shadow:0 1px 20px rgba(15,23,42,0.04);}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;padding:18px 0;}
+  .logo{font-weight:700;font-size:17px;color:var(--primary);display:flex;align-items:center;gap:8px;}
+  .logo-mark{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--primary),#1E293B);display:flex;align-items:center;justify-content:center;color:var(--accent);font-size:14px;font-weight:800;}
+  .nav-links{display:flex;gap:32px;align-items:center;}
+  .nav-links a{font-size:14.5px;font-weight:500;color:var(--text);transition:color .2s;}
+  .nav-links a:hover{color:var(--primary);}
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding:11px 22px;border-radius:10px;font-weight:600;font-size:14.5px;
+    transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+    cursor:pointer;border:none;
+  }
+  .btn-primary{background:var(--primary);color:#fff;box-shadow:0 1px 2px rgba(15,23,42,0.08);}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(15,23,42,0.18);}
+  .btn-accent{background:var(--accent);color:#fff;box-shadow:0 1px 2px rgba(16,185,129,0.15);}
+  .btn-accent:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(16,185,129,0.28);}
+  .btn-ghost{background:transparent;color:var(--primary);border:1px solid var(--border);}
+  .btn-ghost:hover{background:var(--card);}
+  .mobile-toggle{display:none;background:none;border:none;cursor:pointer;padding:6px;}
+
+  /* ---------- Reveal on scroll ---------- */
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease, transform .7s ease;}
+  .reveal.in{opacity:1;transform:translateY(0);}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    padding:180px 0 110px;
+    position:relative;overflow:hidden;
+    background:
+      radial-gradient(600px 300px at 15% 0%, rgba(16,185,129,0.07), transparent 60%),
+      radial-gradient(500px 260px at 90% 10%, rgba(15,23,42,0.05), transparent 60%);
+  }
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    background:var(--accent-soft);color:#047857;
+    padding:7px 14px;border-radius:999px;font-size:13px;font-weight:600;
+    border:1px solid #D1FAE5;
+  }
+  .eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--accent);}
+  .hero h1{font-size:56px;line-height:1.08;font-weight:800;margin:22px 0 20px;max-width:820px;}
+  .hero h1 .accent{color:var(--accent);}
+  .hero p.lede{font-size:19px;color:var(--text-soft);max-width:600px;margin-bottom:36px;}
+  .hero-cta{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-bottom:56px;}
+  .hero-badges{display:flex;gap:28px;flex-wrap:wrap;align-items:center;color:var(--text-soft);font-size:13.5px;font-weight:500;}
+  .hero-badges span{display:flex;align-items:center;gap:8px;}
+  .hero-visual{
+    margin-top:60px;border-radius:20px;border:1px solid var(--border);
+    background:var(--card);box-shadow:0 30px 60px -20px rgba(15,23,42,0.18);
+    overflow:hidden;
+  }
+  .hero-visual .bar{display:flex;gap:6px;padding:14px 18px;border-bottom:1px solid var(--border);background:#fff;}
+  .hero-visual .bar span{width:10px;height:10px;border-radius:50%;background:var(--border);}
+  .dash-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:0;}
+  .dash-panel{padding:28px;border-right:1px solid var(--border);}
+  .dash-row{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px dashed var(--border);font-size:14px;}
+  .dash-row:last-child{border-bottom:none;}
+  .dash-tag{font-size:12px;font-weight:600;padding:3px 9px;border-radius:6px;background:var(--accent-soft);color:#047857;}
+  .dash-side{padding:28px;}
+  .dash-metric{font-family:'Plus Jakarta Sans';font-weight:700;font-size:28px;color:var(--primary);}
+  .dash-bars{display:flex;align-items:flex-end;gap:8px;height:90px;margin-top:16px;}
+  .dash-bars div{flex:1;background:linear-gradient(180deg,var(--accent),#059669);border-radius:6px 6px 0 0;opacity:.85;}
+
+  /* ---------- Section shell ---------- */
+  section{padding:110px 0;}
+  .section-head{max-width:640px;margin-bottom:56px;}
+  .section-head .eyebrow-label{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:14px;display:block;}
+  .section-head h2{font-size:38px;font-weight:800;margin:0 0 16px;line-height:1.15;}
+  .section-head p{font-size:16.5px;color:var(--text-soft);}
+  .alt-bg{background:var(--card);}
+
+  /* ---------- About ---------- */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;}
+  .about-grid p{margin-bottom:18px;font-size:16px;}
+  .timeline{position:relative;padding-left:28px;}
+  .timeline::before{content:'';position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:var(--border);}
+  .t-item{position:relative;padding-bottom:30px;}
+  .t-item:last-child{padding-bottom:0;}
+  .t-item::before{content:'';position:absolute;left:-28px;top:4px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:3px solid var(--accent-soft);}
+  .t-item .yr{font-size:13px;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.04em;}
+  .t-item h4{margin:4px 0 6px;font-size:17px;}
+  .t-item p{font-size:14.5px;color:var(--text-soft);margin:0;}
+  .values-row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:36px;}
+  .value-chip{background:#fff;border:1px solid var(--border);border-radius:12px;padding:16px;text-align:center;font-size:13.5px;font-weight:600;}
+
+  /* ---------- Cards grid ---------- */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
+  .card{
+    background:#fff;border:1px solid var(--border);border-radius:16px;padding:28px;
+    transition:transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:0 20px 40px -16px rgba(15,23,42,0.15);border-color:#CBD5E1;}
+  .card .icon{width:44px;height:44px;border-radius:11px;background:var(--accent-soft);display:flex;align-items:center;justify-content:center;margin-bottom:18px;color:#047857;}
+  .card h3{font-size:18px;margin:0 0 10px;}
+  .card .pill{display:inline-block;font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--text-soft);background:var(--card);border:1px solid var(--border);padding:3px 9px;border-radius:6px;margin-bottom:8px;}
+  .service-block{margin-bottom:10px;}
+  .service-block .label{font-size:12px;font-weight:700;color:var(--accent);text-transform:uppercase;letter-spacing:.04em;}
+  .service-block p{font-size:14px;color:var(--text-soft);margin:2px 0 0;}
+
+  /* ---------- Portfolio ---------- */
+  .portfolio-note{
+    background:#FFFBEB;border:1px solid #FDE68A;color:#92400E;font-size:14px;
+    padding:16px 20px;border-radius:12px;margin-bottom:44px;
+  }
+  .pcard{
+    background:#fff;border:1px solid var(--border);border-radius:18px;overflow:hidden;
+    margin-bottom:24px;transition:box-shadow .25s ease, transform .25s ease;
+  }
+  .pcard:hover{box-shadow:0 24px 48px -20px rgba(15,23,42,0.15);}
+  .pcard-head{padding:26px 30px 0;}
+  .pcard-tag{display:inline-block;font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;background:var(--primary);color:#fff;padding:4px 11px;border-radius:6px;margin-bottom:14px;}
+  .pcard-head h3{font-size:22px;margin:0 0 8px;}
+  .pcard-head p{color:var(--text-soft);font-size:15px;max-width:640px;}
+  .pcard-body{padding:24px 30px 30px;display:grid;grid-template-columns:repeat(2,1fr);gap:14px;}
+  .pstep{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:16px 18px;}
+  .pstep .num{font-size:12px;font-weight:700;color:var(--accent);}
+  .pstep h5{margin:6px 0 4px;font-size:14.5px;color:var(--primary);}
+  .pstep p{margin:0;font-size:13.5px;color:var(--text-soft);}
+  .pcard-value{grid-column:1/-1;background:var(--accent-soft);border-radius:12px;padding:16px 18px;border:1px solid #D1FAE5;}
+  .pcard-value strong{color:#047857;font-size:13px;text-transform:uppercase;letter-spacing:.04em;}
+  .pcard-value p{margin:6px 0 0;font-size:14px;color:#065F46;}
+  .skills-row{display:flex;flex-wrap:wrap;gap:8px;padding:0 30px 26px;}
+  .skill-tag{font-size:12.5px;font-weight:600;background:var(--card);border:1px solid var(--border);border-radius:999px;padding:5px 12px;color:var(--text);}
+
+  /* ---------- Software ---------- */
+  .badge-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;}
+  .badge{
+    background:#fff;border:1px solid var(--border);border-radius:16px;padding:26px;
+    display:flex;align-items:center;gap:16px;transition:box-shadow .2s ease, transform .2s ease;
+  }
+  .badge:hover{transform:translateY(-4px);box-shadow:0 16px 32px -18px rgba(15,23,42,0.15);}
+  .badge-icon{width:48px;height:48px;border-radius:12px;background:var(--primary);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:15px;flex-shrink:0;}
+  .badge h4{margin:0 0 3px;font-size:15.5px;}
+  .badge span{font-size:13px;color:var(--text-soft);}
+
+  /* ---------- Recommendation ---------- */
+  .rec-card{
+    background:var(--primary);border-radius:22px;padding:52px;color:#fff;position:relative;overflow:hidden;
+  }
+  .rec-card::before{
+    content:'"';position:absolute;top:-30px;right:20px;font-size:220px;font-family:'Plus Jakarta Sans';color:rgba(255,255,255,0.05);
+  }
+  .rec-themes{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:32px 0;position:relative;z-index:1;}
+  .rec-theme{background:rgba(255,255,255,0.06);border:1px solid rgba(255,255,255,0.12);border-radius:12px;padding:16px;font-size:14px;font-weight:600;text-align:center;}
+  .rec-note{font-size:13.5px;color:rgba(255,255,255,0.55);margin-top:20px;position:relative;z-index:1;}
+
+  /* ---------- FAQ ---------- */
+  .faq-item{border-bottom:1px solid var(--border);}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;padding:24px 0;
+    display:flex;justify-content:space-between;align-items:center;cursor:pointer;
+    font-family:'Plus Jakarta Sans';font-size:16.5px;font-weight:600;color:var(--primary);
+  }
+  .faq-q .chev{transition:transform .25s ease;color:var(--text-soft);}
+  .faq-item.open .faq-q .chev{transform:rotate(180deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+  .faq-a p{padding:0 0 24px;color:var(--text-soft);font-size:15px;max-width:680px;}
+
+  /* ---------- CTA ---------- */
+  .cta-banner{
+    background:linear-gradient(135deg,var(--primary),#1E293B);
+    border-radius:26px;padding:64px;text-align:center;color:#fff;position:relative;overflow:hidden;
+  }
+  .cta-banner::after{
+    content:'';position:absolute;inset:0;
+    background:radial-gradient(400px 200px at 80% 20%, rgba(16,185,129,0.2), transparent 70%);
+  }
+  .cta-banner h2{color:#fff;font-size:32px;margin-bottom:14px;position:relative;z-index:1;}
+  .cta-banner p{color:rgba(255,255,255,0.7);font-size:16px;margin-bottom:32px;position:relative;z-index:1;}
+  .cta-banner .hero-cta{justify-content:center;position:relative;z-index:1;}
+
+  /* ---------- Contact ---------- */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;}
+  .form-field{margin-bottom:18px;}
+  .form-field label{display:block;font-size:13.5px;font-weight:600;color:var(--primary);margin-bottom:6px;}
+  .form-field input,.form-field select,.form-field textarea{
+    width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--border);
+    font-family:'Inter';font-size:14.5px;color:var(--text);background:#fff;
+    transition:border-color .2s ease, box-shadow .2s ease;
+  }
+  .form-field input:focus,.form-field select:focus,.form-field textarea:focus{
+    outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(16,185,129,0.12);
+  }
+  .contact-info-item{display:flex;gap:14px;margin-bottom:22px;}
+  .contact-info-item .ico{width:40px;height:40px;border-radius:10px;background:var(--accent-soft);color:#047857;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+  .contact-info-item h5{margin:0 0 3px;font-size:14.5px;color:var(--primary);}
+  .contact-info-item p{margin:0;font-size:14px;color:var(--text-soft);}
+
+  /* ---------- Footer ---------- */
+  footer{border-top:1px solid var(--border);padding:56px 0 32px;}
+  .footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px;margin-bottom:48px;}
+  .footer-grid h5{font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--text-soft);margin:0 0 16px;}
+  .footer-grid a{display:block;font-size:14.5px;color:var(--text);margin-bottom:10px;transition:color .2s;}
+  .footer-grid a:hover{color:var(--accent);}
+  .footer-bottom{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--border);padding-top:24px;font-size:13px;color:var(--text-soft);flex-wrap:wrap;gap:12px;}
+
+  /* ---------- Responsive ---------- */
+  @media(max-width:900px){
+    .hero h1{font-size:38px;}
+    .about-grid,.grid-3,.contact-grid,.rec-themes,.badge-grid{grid-template-columns:1fr;}
+    .pcard-body{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+    .nav-links{display:none;}
+    .mobile-toggle{display:block;}
+    .values-row{grid-template-columns:1fr 1fr;}
+    .dash-grid{grid-template-columns:1fr;}
+    .dash-panel{border-right:none;border-bottom:1px solid var(--border);}
+    section{padding:72px 0;}
+    .cta-banner,.rec-card{padding:36px 24px;}
+  }
+  @media(prefers-reduced-motion:reduce){
+    *{transition:none !important;animation:none !important;}
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#" class="logo"><span class="logo-mark">MS</span> Michelle Suico-Nungay</a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#portfolio">How I Work</a>
+      <a href="#software">Tools</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact" class="btn btn-primary" style="padding:9px 18px;">Book a Call</a>
+    </div>
+    <button class="mobile-toggle" aria-label="Menu">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F172A" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="container">
+    <span class="eyebrow"><span class="dot"></span> Certified QuickBooks ProAdvisor</span>
+    <h1>Financially organized books for <span class="accent">property management</span> &amp; real estate businesses.</h1>
+    <p class="lede">I handle the bookkeeping, accounts payable, and reporting behind the scenes, so you can spend less time reconciling and more time running your properties.</p>
+    <div class="hero-cta">
+      <a href="#contact" class="btn btn-accent">Book a Discovery Call</a>
+      <a href="#services" class="btn btn-ghost">See Services</a>
+    </div>
+    <div class="hero-badges">
+      <span>✓ 7+ years of bookkeeping experience</span>
+      <span>✓ QuickBooks Online &amp; Xero</span>
+      <span>✓ Property management specialist</span>
+    </div>
+
+    <div class="hero-visual reveal">
+      <div class="bar"><span></span><span></span><span></span></div>
+      <div class="dash-grid">
+        <div class="dash-panel">
+          <div class="dash-row"><span>Accounts Payable</span><span class="dash-tag">Reconciled</span></div>
+          <div class="dash-row"><span>Bank Feed — Operating Account</span><span class="dash-tag">Matched</span></div>
+          <div class="dash-row"><span>Monthly Close — Property 12</span><span class="dash-tag">Complete</span></div>
+          <div class="dash-row"><span>Vendor Invoices Processed</span><span class="dash-tag">Reviewed</span></div>
+        </div>
+        <div class="dash-side">
+          <div class="dash-metric">Month-End</div>
+          <div style="font-size:13px;color:var(--text-soft);margin-top:2px;">Close Checklist Status</div>
+          <div class="dash-bars">
+            <div style="height:40%;"></div><div style="height:65%;"></div><div style="height:52%;"></div>
+            <div style="height:80%;"></div><div style="height:60%;"></div><div style="height:90%;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow-label">About Michelle</span>
+      <h2>Detail-oriented bookkeeping, built on real property management experience.</h2>
+    </div>
+    <div class="about-grid">
+      <div class="reveal">
+        <p>I'm Michelle Suico-Nungay, a Certified QuickBooks ProAdvisor with over 7 years of bookkeeping and accounting support experience. Most of my background is in property management and real estate, where I've handled the day-to-day accounting that keeps a portfolio of properties running smoothly.</p>
+        <p>I care about accuracy and clear communication. When you hand off your books, you should know exactly where things stand, without having to chase anyone down for an update.</p>
+        <p>My approach is straightforward: understand how your business actually operates, set up a bookkeeping system that fits it, and keep it consistent month after month.</p>
+        <div class="values-row">
+          <div class="value-chip">Accuracy First</div>
+          <div class="value-chip">Clear Communication</div>
+          <div class="value-chip">Confidentiality</div>
+          <div class="value-chip">Consistency</div>
+          <div class="value-chip">Ownership</div>
+          <div class="value-chip">Process-Minded</div>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="timeline">
+          <div class="t-item">
+            <span class="yr">Certification</span>
+            <h4>Certified QuickBooks ProAdvisor</h4>
+            <p>Formal QuickBooks Online certification supporting day-to-day bookkeeping and cleanup work.</p>
+          </div>
+          <div class="t-item">
+            <span class="yr">Core Experience</span>
+            <h4>Property Management Accounting</h4>
+            <p>Accounts payable, vendor management, and monthly bookkeeping for property management operations.</p>
+          </div>
+          <div class="t-item">
+            <span class="yr">Core Experience</span>
+            <h4>Real Estate &amp; Small Business Support</h4>
+            <p>Bank reconciliation, financial reporting, and bookkeeping cleanup across real estate and small business accounts.</p>
+          </div>
+          <div class="t-item">
+            <span class="yr">Today</span>
+            <h4>Freelance Bookkeeping</h4>
+            <p>Bringing 7+ years of in-house experience to property management companies and real estate businesses as an independent bookkeeper.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="alt-bg">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow-label">Services</span>
+      <h2>Bookkeeping support built around how real estate businesses operate.</h2>
+      <p>Each service is scoped around a specific problem, so you know exactly what you're getting.</p>
+    </div>
+    <div class="grid-3" id="services-grid"></div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="portfolio">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow-label">How I Work</span>
+      <h2>Representative bookkeeping workflows.</h2>
+      <p>Michelle is building her freelance practice after 7+ years of in-house experience. The examples below are representative workflows based on her day-to-day responsibilities, not case studies from named clients.</p>
+    </div>
+    <div class="portfolio-note reveal">
+      <strong>Note:</strong> The projects below are Representative Projects and Sample Bookkeeping Processes created to illustrate how Michelle approaches this work. They do not reference actual client names, figures, or results.
+    </div>
+    <div id="portfolio-list"></div>
+  </div>
+</section>
+
+<!-- SOFTWARE -->
+<section class="alt-bg" id="software">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow-label">Software</span>
+      <h2>Tools I work in every day.</h2>
+    </div>
+    <div class="badge-grid" id="badge-grid"></div>
+  </div>
+</section>
+
+<!-- RECOMMENDATION -->
+<section id="recommendation">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow-label">Professional Recommendation</span>
+      <h2>What a former manager had to say.</h2>
+    </div>
+    <div class="rec-card reveal">
+      <p style="font-size:19px;max-width:640px;position:relative;z-index:1;color:rgba(255,255,255,0.85);">A former manager provided Michelle with a professional recommendation. Rather than reproduce it directly, here are the consistent themes it highlighted.</p>
+      <div class="rec-themes">
+        <div class="rec-theme">Professionalism</div>
+        <div class="rec-theme">Dependability</div>
+        <div class="rec-theme">Strong Ownership</div>
+        <div class="rec-theme">Clear Communication</div>
+        <div class="rec-theme">Attention to Detail</div>
+        <div class="rec-theme">Reliable Under Deadlines</div>
+        <div class="rec-theme">Accounts Payable Expertise</div>
+        <div class="rec-theme">Trusted with Sensitive Data</div>
+      </div>
+      <p class="rec-note">Based on feedback from a former manager.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHY WORK WITH MICHELLE -->
+<section class="alt-bg" id="why">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow-label">Why Work Together</span>
+      <h2>What you can expect when I manage your books.</h2>
+    </div>
+    <div class="grid-3" id="why-grid"></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container" style="max-width:760px;">
+    <div class="section-head reveal">
+      <span class="eyebrow-label">FAQ</span>
+      <h2>Common questions.</h2>
+    </div>
+    <div id="faq-list"></div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section>
+  <div class="container">
+    <div class="cta-banner reveal">
+      <h2>Let's get your books in order.</h2>
+      <p>Book a discovery call to talk through where your bookkeeping stands today and what a monthly system with Michelle would look like.</p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-accent">Book a Discovery Call</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="alt-bg">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow-label">Get In Touch</span>
+      <h2>Tell me about your business.</h2>
+      <p>Share a few details and I'll follow up to schedule a discovery call.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="reveal">
+        <form id="contact-form">
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" required>
+          </div>
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@company.com" required>
+          </div>
+          <div class="form-field">
+            <label for="biztype">Business Type</label>
+            <select id="biztype" name="biztype">
+              <option>Property Management Company</option>
+              <option>Real Estate Investor</option>
+              <option>HOA Management Company</option>
+              <option>Real Estate Agency</option>
+              <option>Small Business</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="message">What's going on with your books?</label>
+            <textarea id="message" name="message" rows="4" placeholder="A short summary of what you're looking for help with"></textarea>
+          </div>
+          <button type="submit" class="btn btn-accent" style="width:100%;">Send Message</button>
+        </form>
+      </div>
+      <div class="reveal">
+        <div class="contact-info-item">
+          <div class="ico">✓</div>
+          <div><h5>Free Discovery Call</h5><p>A short call to understand your business and see if we're a good fit.</p></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="ico">✓</div>
+          <div><h5>Response Within 1–2 Business Days</h5><p>I'll follow up personally to schedule a time that works for you.</p></div>
+        </div>
+        <div class="contact-info-item">
+          <div class="ico">✓</div>
+          <div><h5>Confidential by Default</h5><p>Your financial information is handled with the same care as any client account.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="#" class="logo" style="margin-bottom:14px;"><span class="logo-mark">MS</span> Michelle Suico-Nungay</a>
+        <p style="font-size:14px;color:var(--text-soft);max-width:280px;margin-top:12px;">Certified QuickBooks ProAdvisor helping property management and real estate businesses stay financially organized.</p>
+      </div>
+      <div>
+        <h5>Services</h5>
+        <a href="#services">Monthly Bookkeeping</a>
+        <a href="#services">Accounts Payable</a>
+        <a href="#services">Bank Reconciliation</a>
+        <a href="#services">Financial Reporting</a>
+      </div>
+      <div>
+        <h5>Company</h5>
+        <a href="#about">About</a>
+        <a href="#portfolio">How I Work</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div>
+        <h5>Software</h5>
+        <a href="#software">QuickBooks Online</a>
+        <a href="#software">Xero</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Michelle Suico-Nungay. All rights reserved.</span>
+      <span>Certified QuickBooks ProAdvisor</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ---- Data ----
+const services = [
+  {label:"Recurring", title:"Monthly Bookkeeping", problem:"Books fall behind and no one has an accurate picture of the numbers.", solution:"Ongoing transaction recording, categorization, and monthly close.", benefit:"Up-to-date books you can rely on every month."},
+  {label:"Payables", title:"Accounts Payable", problem:"Vendor invoices pile up and payments get missed or duplicated.", solution:"Invoice tracking, approval routing, and scheduled payments.", benefit:"Vendors paid on time, with a clear payment trail."},
+  {label:"Receivables", title:"Accounts Receivable", problem:"Tenant or client payments are hard to track across properties.", solution:"Invoicing, payment tracking, and follow-up on outstanding balances.", benefit:"A clear view of what's owed and when it's expected."},
+  {label:"Payroll", title:"Payroll Support", problem:"Payroll processing takes time away from running the business.", solution:"Payroll preparation, record keeping, and review support.", benefit:"Payroll handled accurately and on schedule."},
+  {label:"Accuracy", title:"Bank Reconciliation", problem:"Bank records and books don't match, and discrepancies go unresolved.", solution:"Monthly matching of bank transactions to the books, with discrepancies investigated.", benefit:"Confidence that your bank balance and books agree."},
+  {label:"Reporting", title:"Financial Reporting", problem:"Owners lack a clear, current view of financial performance.", solution:"Regular P&L, balance sheet, and cash flow reporting.", benefit:"Reports you can use to make decisions, not just file away."},
+  {label:"Platform", title:"QuickBooks Online", problem:"QuickBooks is set up but not being used to its full potential.", solution:"Setup, chart of accounts structure, and ongoing management as a Certified ProAdvisor.", benefit:"A QuickBooks file that actually reflects your business."},
+  {label:"Platform", title:"Xero Accounting", problem:"Teams using Xero need a bookkeeper comfortable in that platform.", solution:"Day-to-day bookkeeping and reconciliation inside Xero.", benefit:"Consistent bookkeeping regardless of platform."},
+  {label:"Cleanup", title:"Bookkeeping Cleanup", problem:"Books are messy, out of date, or were left in disarray by a previous bookkeeper.", solution:"A structured review, correction, and reconciliation of historical records.", benefit:"A clean, accurate starting point to build from."},
+];
+
+const svgIcons = {
+  "Monthly Bookkeeping":'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="8" y1="14" x2="14" y2="14"/></svg>',
+  "Accounts Payable":'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10h18M5 6h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/></svg>',
+  "Accounts Receivable":'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>',
+  "Payroll Support":'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/></svg>',
+  "Bank Reconciliation":'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 10h16M4 10l8-6 8 6M6 10v9M18 10v9M2 19h20"/></svg>',
+  "Financial Reporting":'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg>',
+  "QuickBooks Online":'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>',
+  "Xero Accounting":'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M8 8l8 8M16 8l-8 8"/></svg>',
+  "Bookkeeping Cleanup":'<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h11"/><path d="M18 16l3 3-3 3"/></svg>'
+};
+
+document.getElementById('services-grid').innerHTML = services.map(s => `
+  <div class="card">
+    <div class="icon">${svgIcons[s.title] || ''}</div>
+    <span class="pill">${s.label}</span>
+    <h3>${s.title}</h3>
+    <div class="service-block"><span class="label">Problem</span><p>${s.problem}</p></div>
+    <div class="service-block"><span class="label">Solution</span><p>${s.solution}</p></div>
+    <div class="service-block"><span class="label">Client Benefit</span><p>${s.benefit}</p></div>
+  </div>
+`).join('');
+
+const portfolio = [
+  {
+    tag:"Representative Project",
+    title:"Complete Accounts Payable Management",
+    desc:"A representative walkthrough of how invoices move from receipt to payment, based on the accounts payable processes Michelle has managed in property management operations.",
+    steps:[
+      ["Business Challenge","A growing portfolio of properties means a steady stream of vendor invoices that need to be reviewed, approved, and paid accurately and on time."],
+      ["Invoice Processing","Invoices are logged, coded to the correct property and expense account, and checked for accuracy before entry."],
+      ["Vendor Management","Vendor records are kept current, including terms and contact details, to avoid payment delays or duplicate entries."],
+      ["Approval Workflow","Invoices are routed for approval before payment, keeping a clear record of who authorized each expense."],
+      ["Payment Scheduling","Payments are scheduled around due dates and cash flow, avoiding late fees and unnecessary rush payments."],
+      ["Month-End Reconciliation","AP balances are reconciled against vendor statements and the general ledger at month-end."],
+    ],
+    value:"A predictable AP process means vendors are paid reliably and property managers always know what's outstanding.",
+    skills:["QuickBooks Online","Vendor Management","Invoice Coding","Approval Workflows","Cash Flow Awareness"]
+  },
+  {
+    tag:"Sample Bookkeeping Process",
+    title:"Monthly Bookkeeping for a Property Management Company",
+    desc:"An illustrative monthly bookkeeping cycle reflecting how Michelle structures recurring bookkeeping for property management clients.",
+    steps:[
+      ["Recording Transactions","Bank and credit card transactions are recorded and matched to supporting documentation."],
+      ["Expense Categorization","Each transaction is coded to the correct property and expense category for clean reporting."],
+      ["Ongoing Bookkeeping","Books are kept current throughout the month rather than left for a rushed catch-up."],
+      ["Bank Reconciliation","Bank and credit card accounts are reconciled against statements."],
+      ["Month-End Close","Adjusting entries are made and accounts are reviewed for accuracy before closing the month."],
+      ["Financial Reporting","P&L and balance sheet reports are prepared for owner review."],
+    ],
+    value:"Consistent monthly bookkeeping gives property owners a reliable, current view of each property's performance.",
+    skills:["Property Management Accounting","Transaction Coding","Month-End Close","Reporting"]
+  },
+  {
+    tag:"Typical Client Workflow",
+    title:"Bank Reconciliation Workflow",
+    desc:"A representative view of how bank accounts are reconciled each month to keep the books aligned with actual bank activity.",
+    steps:[
+      ["Matching Transactions","Bank feed transactions are matched against recorded entries in the books."],
+      ["Resolving Discrepancies","Unmatched or duplicate transactions are investigated and corrected."],
+      ["Reconciling Accounts","Each account is reconciled to its bank statement balance."],
+      ["Maintaining Accuracy","Reconciliation reports are reviewed to confirm the books stay accurate month over month."],
+    ],
+    value:"Regular reconciliation catches errors early and keeps financial records trustworthy.",
+    skills:["Bank Reconciliation","QuickBooks Online","Xero","Attention to Detail"]
+  },
+  {
+    tag:"Representative Project",
+    title:"Financial Reporting Process",
+    desc:"An overview of how recurring financial reports are prepared to support informed business decisions, without inventing specific figures.",
+    steps:[
+      ["Profit & Loss","Monthly P&L statements are prepared to show income and expenses by category."],
+      ["Balance Sheet","Balance sheets are reviewed to confirm assets, liabilities, and equity are accurately reflected."],
+      ["Cash Flow Monitoring","Cash position is reviewed regularly to flag any timing concerns early."],
+      ["Expense Review","Expense categories are reviewed for accuracy and unusual activity."],
+      ["Management Reporting","Reports are packaged in a clear, consistent format for ownership review."],
+    ],
+    value:"Organized, timely reports give business owners the information they need to make decisions with confidence.",
+    skills:["Financial Reporting","QuickBooks Online","Xero","Management Reporting"]
+  },
+  {
+    tag:"Sample Bookkeeping Process",
+    title:"Payroll Administration Support",
+    desc:"A representative look at how payroll support fits into the broader bookkeeping cycle.",
+    steps:[
+      ["Payroll Preparation","Hours and payroll data are gathered and reviewed ahead of each pay cycle."],
+      ["Record Keeping","Payroll records are maintained accurately for reporting and compliance purposes."],
+      ["Review","Payroll runs are reviewed for accuracy before finalizing."],
+      ["Compliance Support","Documentation is kept organized to support tax and compliance requirements."],
+    ],
+    value:"Reliable payroll support means employees are paid accurately and on time, with clean records to back it up.",
+    skills:["Payroll Support","Compliance Awareness","Record Keeping"]
+  },
+  {
+    tag:"Representative Project",
+    title:"QuickBooks Online Cleanup",
+    desc:"A representative cleanup process for books that have fallen behind or need correction, based on typical cleanup engagements.",
+    steps:[
+      ["Reviewing the Books","A full review of the existing QuickBooks file to identify errors and gaps."],
+      ["Cleaning Transactions","Miscategorized or duplicate transactions are corrected."],
+      ["Organizing Accounts","The chart of accounts is reviewed and organized for clarity."],
+      ["Reconciling Balances","All accounts are reconciled to confirm accuracy going forward."],
+      ["Preparing Accurate Reports","Clean reports are produced once the file is brought current."],
+    ],
+    value:"A cleanup gives you a trustworthy starting point, so ongoing bookkeeping can be built on solid records.",
+    skills:["QuickBooks Online","Bookkeeping Cleanup","Certified ProAdvisor","Reconciliation"]
+  },
+];
+
+document.getElementById('portfolio-list').innerHTML = portfolio.map(p => `
+  <div class="pcard">
+    <div class="pcard-head">
+      <span class="pcard-tag">${p.tag}</span>
+      <h3>${p.title}</h3>
+      <p>${p.desc}</p>
+    </div>
+    <div class="pcard-body">
+      ${p.steps.map((s,i) => `
+        <div class="pstep">
+          <div class="num">0${i+1}</div>
+          <h5>${s[0]}</h5>
+          <p>${s[1]}</p>
+        </div>
+      `).join('')}
+      <div class="pcard-value">
+        <strong>Business Value</strong>
+        <p>${p.value}</p>
+      </div>
+    </div>
+    <div class="skills-row">
+      ${p.skills.map(s => `<span class="skill-tag">${s}</span>`).join('')}
+    </div>
+  </div>
+`).join('');
+
+const softwareBadges = [
+  {name:"QuickBooks Online", desc:"Daily bookkeeping platform", init:"QB"},
+  {name:"Certified QuickBooks ProAdvisor", desc:"Official Intuit certification", init:"✓"},
+  {name:"Xero Accounting", desc:"Cloud accounting platform", init:"XE"},
+  {name:"Bookkeeping", desc:"Transaction recording & coding", init:"BK"},
+  {name:"Accounts Payable", desc:"Vendor & payment management", init:"AP"},
+  {name:"Financial Reporting", desc:"P&L, balance sheet, cash flow", init:"FR"},
+];
+document.getElementById('badge-grid').innerHTML = softwareBadges.map(b => `
+  <div class="badge">
+    <div class="badge-icon">${b.init}</div>
+    <div><h4>${b.name}</h4><span>${b.desc}</span></div>
+  </div>
+`).join('');
+
+const whyItems = [
+  {t:"Attention to Detail", d:"Every transaction is checked against supporting documentation before it's recorded."},
+  {t:"Accurate Financial Records", d:"Books that reflect what's actually happening in your business, month after month."},
+  {t:"Reliable Communication", d:"You'll know the status of your books without having to ask."},
+  {t:"Confidentiality", d:"Financial information is treated as sensitive, always."},
+  {t:"Organized Workflows", d:"A consistent monthly process, not an ad-hoc catch-up."},
+  {t:"Process Improvement Mindset", d:"Looking for ways to make your bookkeeping system cleaner and easier to maintain."},
+  {t:"Certified QuickBooks ProAdvisor", d:"Formal certification backing day-to-day QuickBooks work."},
+  {t:"Professional Service", d:"Straightforward, dependable support you can build a long-term working relationship on."},
+];
+document.getElementById('why-grid').innerHTML = whyItems.map(w => `
+  <div class="card">
+    <div class="icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg></div>
+    <h3>${w.t}</h3>
+    <p style="font-size:14.5px;color:var(--text-soft);margin:0;">${w.d}</p>
+  </div>
+`).join('');
+
+const faqs = [
+  {q:"What types of businesses do you work with?", a:"Mainly property management companies, real estate investors, HOA management companies, real estate agencies, and small businesses that need reliable, recurring bookkeeping."},
+  {q:"Do you work with QuickBooks and Xero?", a:"Yes. I'm a Certified QuickBooks ProAdvisor and also work regularly in Xero, so I can support whichever platform your business already uses."},
+  {q:"Can you clean up books that have fallen behind?", a:"Yes. Bookkeeping cleanup is one of my core services, whether books are a few months behind or have been neglected for longer."},
+  {q:"How does a typical engagement start?", a:"We start with a discovery call to understand your business and current bookkeeping setup, then agree on scope before any work begins."},
+  {q:"Do you handle payroll?", a:"I provide payroll support, including preparation, record keeping, and review, alongside your regular bookkeeping."},
+  {q:"How do you handle sensitive financial information?", a:"Confidentiality is a core part of how I work. Financial information is handled with care and shared only with authorized parties."},
+];
+document.getElementById('faq-list').innerHTML = faqs.map((f,i) => `
+  <div class="faq-item">
+    <button class="faq-q" data-i="${i}">${f.q} <span class="chev">▾</span></button>
+    <div class="faq-a"><p>${f.a}</p></div>
+  </div>
+`).join('');
+
+// FAQ accordion
+document.querySelectorAll('.faq-q').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const item = btn.parentElement;
+    const answer = item.querySelector('.faq-a');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(el => {
+      el.classList.remove('open');
+      el.querySelector('.faq-a').style.maxHeight = null;
+    });
+    if(!isOpen){
+      item.classList.add('open');
+      answer.style.maxHeight = answer.scrollHeight + 'px';
+    }
+  });
+});
+
+// Nav scroll state
+const navEl = document.getElementById('nav');
+window.addEventListener('scroll', () => {
+  navEl.classList.toggle('scrolled', window.scrollY > 12);
+});
+
+// Reveal on scroll
+const revealEls = document.querySelectorAll('.reveal, .card, .pcard, .badge');
+revealEls.forEach(el => el.classList.add('reveal'));
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.classList.add('in');
+      io.unobserve(entry.target);
+    }
+  });
+}, {threshold:0.12});
+revealEls.forEach(el => io.observe(el));
+
+// Contact form (demo only, no backend wired)
+document.getElementById('contact-form').addEventListener('submit', (e) => {
+  e.preventDefault();
+  const btn = e.target.querySelector('button[type="submit"]');
+  const original = btn.textContent;
+  btn.textContent = 'Message Sent';
+  btn.style.background = '#059669';
+  setTimeout(() => { btn.textContent = original; btn.style.background = ''; }, 2500);
+  e.target.reset();
+});
+</script>
+</body>
+</html>
